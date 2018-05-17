@@ -11,8 +11,8 @@ Ce projet permet d'avoir des cas d'usages sur lesquels s'inspirer pour vos futur
 ** Ecrire dans un fichier texte
 ** Ecrire dans un fichier XML
 ** Ecrire dans un fichier Excel
-*Les exception
-**Propager une exception
-**Lever une exception
-**Récupérer une exception
-**Ecrire un fichier de log
+* Les exception
+** Propager une exception
+** Lever une exception
+** Récupérer une exception
+** Ecrire un fichier de log
