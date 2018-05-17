@@ -1,0 +1,18 @@
+= Cook Book JAVA
+
+== Présentation
+Ce projet permet d'avoir des cas d'usages sur lesquels s'inspirer pour vos futurs projets. Les différentes classes comportent des commentaires décrivant chaque méthodes de façon détaillés.
+
+== Cas d'usages
+
+* Les entrées/Sorties en JAVA
+** Afficher un message dans la console
+** Saisir des données en mode console
+** Ecrire dans un fichier texte
+** Ecrire dans un fichier XML
+** Ecrire dans un fichier Excel
+*Les exception
+**Propager une exception
+**Lever une exception
+**Récupérer une exception
+**Ecrire un fichier de log
