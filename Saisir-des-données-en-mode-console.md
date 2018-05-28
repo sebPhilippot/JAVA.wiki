@@ -1,1 +1,1 @@
-Pour demander à l'utilisateur on utilise la classe Scanner dont la documentation se trouve [ici](https://docs.oracle.com/javase/9/docs/api/java/util/Scanner.html)
+Pour demander à l'utilisateur on utilise la classe Scanner dont la documentation se trouve [ici](https://docs.oracle.com/javase/9/docs/api/java/util/Scanner.html.
