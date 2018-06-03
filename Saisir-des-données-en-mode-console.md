@@ -25,6 +25,7 @@ On demande a l'utilisateur de saisir un entier et on 'range' cette valeur dans l
 > String s = sc.nextLine();
 
 > Dans cet exemple, si l'utilisateur saisit "Philippot Sébastien" la méthode NextLine renverra la totalité de la saisie même s'il y a des espaces.
+
 Exemple avec une chaîne de caractère (plusieurs champs séparés par des espaces) attendue:
 
 > ```
