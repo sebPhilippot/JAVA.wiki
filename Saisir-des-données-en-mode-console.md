@@ -5,5 +5,5 @@ Cette classe permet de découper du texte selon un délimiteur. Par défaut ce d
 En faisant l'exemple donné dans la documentation ci-dessus : 
 
 `Scanner sc = new Scanner(System.in);
-     int i = sc.nextInt();`
+ int i = sc.nextInt();`
 
