@@ -10,10 +10,10 @@ int i = sc.nextInt();
 ```
 On demande a l'utilisateur de saisir un entier et on 'range' cette valeur dans la variable i. Le type de la valeur reçue est déterminée par la méthode Next donné dans la documentation ci-dessus.
 
-| First Header  | Second Header |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| Valeur de retour  | Méthodes      | Descriptions |
+| -------------     | ------------- |-------------|
+| String            | next()        |Permet de renvoyer le prochain mot séparé par un espace |
+| Content Cell      | Content Cell  | |
 
 
 Exemple avec une chaîne de caractère attendue:
