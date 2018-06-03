@@ -8,4 +8,11 @@ En faisant l'exemple donné dans la documentation ci-dessus :
 Scanner sc = new Scanner(System.in);
 int i = sc.nextInt();
 ```
+On demande a l'utilisateur de saisir un entier et on 'range' cette valeur dans la variable i.Le type de la valeur reçu est déterminé par la méthode Next[type] donné dans la documentation ci-dessus.
+
+Exemple avec une chaîne de caractère attendue:
+```
+Scanner sc = new Scanner(System.in);
+String s = sc.nextLine();
+```
 
