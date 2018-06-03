@@ -17,6 +17,7 @@ On demande a l'utilisateur de saisir un entier et on 'range' cette valeur dans l
 | int     | nextInt() | Permet de renvoyer la prochaine valeur de type int séparé par un espace|
 | boolean     | nextBoolean() | Permet de renvoyer la prochaine valeur de type booléen séparé par un espace|
 | float     | nextFloat() | Permet de renvoyer la prochaine valeur de type float séparé par un espace|
+| String     | nextLine() | Permet de renvoyer la prochaine ligne|
 
 
 Exemple avec une chaîne de caractère attendue:
