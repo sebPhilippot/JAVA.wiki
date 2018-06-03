@@ -13,7 +13,10 @@ On demande a l'utilisateur de saisir un entier et on 'range' cette valeur dans l
 | Valeur de retour  | Méthodes      | Descriptions |
 | -------------     | ------------- |-------------|
 | String            | next()        |Permet de renvoyer le prochain mot séparé par un espace |
-| Content Cell      | Content Cell  | |
+| double     | nextDouble() | Permet de renvoyer la prochaine valeur de type double séparé par un espace|
+| int     | nextInt() | Permet de renvoyer la prochaine valeur de type int séparé par un espace|
+| boolean     | nextBoolean() | Permet de renvoyer la prochaine valeur de type booléen séparé par un espace|
+| float     | nextFloat() | Permet de renvoyer la prochaine valeur de type float séparé par un espace|
 
 
 Exemple avec une chaîne de caractère attendue:
