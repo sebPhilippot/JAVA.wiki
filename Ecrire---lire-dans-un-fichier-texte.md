@@ -1,1 +1,3 @@
-.....
+La documentation générales pour les entrées/Sorties est [ici](https://docs.oracle.com/javase/tutorial/essential/io/streams.html)
+
+## Ecriture caractère par caractère dans un fichier texte
