@@ -1,7 +1,27 @@
-La documentation générales pour les entrées/Sorties est [ici](https://docs.oracle.com/javase/tutorial/essential/io/streams.html)
+La documentation générale pour les entrées/Sorties est [ici](https://docs.oracle.com/javase/tutorial/essential/io/streams.html)
 
 ## Ecriture caractère par caractère dans un fichier texte
 
-Pour  réaliser ce type d'écriture, nous utilisont la classe FileWriter. la documentation se trouve [ici](https://docs.oracle.com/javase/tutorial/essential/io/charstreams.html)
+Pour  réaliser ce type d'écriture, nous utilisons la classe FileWriter. la documentation se trouve [ici](https://docs.oracle.com/javase/tutorial/essential/io/charstreams.html)
+
+La première étapes est de créer une instance de cette classe : 
 
   `FileWriter fw=new FileWriter("fichier.txt");`
+
+Cette classe a un constructeur déclaré comme ceci : 
+
+`public FileWriter(String string) throws IOException`
+Ce qui oblige d'ajouter un block try/catch dans l'instanciation de cette classe. En effet, lorsque nous faisons `new FileWriter("fichier.txt");``nous faisons appel au constructeur ci-dessous.
+
+le code devient donc 
+
+```
+try{
+FileWriter fw=new FileWriter("fichier.txt");
+}
+catch(IOExceptions ioex){
+  ioex.printStacktrace();
+}
+```
+
+ `
