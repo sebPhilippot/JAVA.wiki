@@ -25,5 +25,15 @@ catch(IOExceptions ioex){
 ```
 La seconde étape consiste à insérer des caractères dans  cet objet : 
 
-`fw.write('a');
- `
+`fw.write('a');`
+
+le code devient donc : 
+```
+try{
+FileWriter fw=new FileWriter("fichier.txt");
+fw.write('a');
+}
+catch(IOExceptions ioex){
+  ioex.printStacktrace();
+}
+```
