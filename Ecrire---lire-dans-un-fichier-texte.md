@@ -37,3 +37,18 @@ catch(IOExceptions ioex){
   ioex.printStacktrace();
 }
 ```
+
+La troisième étape consiste à libérer la ressource. La documentation ([ici](https://docs.oracle.com/javase/tutorial/essential/io/bytestreams.html) insiste bien sur l'importance de libérer les ressources. Elle préconise de le faire dans un bloc Finally.
+
+La code complet devient 
+
+```
+FileWriter fw
+try{
+fw=new FileWriter("fichier.txt");
+fw.write('a');
+}
+catch(IOExceptions ioex){
+  ioex.printStacktrace();
+}
+```
