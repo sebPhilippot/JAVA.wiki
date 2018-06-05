@@ -23,5 +23,7 @@ catch(IOExceptions ioex){
   ioex.printStacktrace();
 }
 ```
+La seconde étape consiste à insérer des caractères dans  cet objet : 
 
+`fw.write('a');
  `
