@@ -50,5 +50,7 @@ fw.write('a');
 }
 catch(IOExceptions ioex){
   ioex.printStacktrace();
-}
+}finally {
+    fw.close();
+
 ```
