@@ -1,6 +1,6 @@
 La documentation générale pour les entrées/Sorties est [ici](https://docs.oracle.com/javase/tutorial/essential/io/streams.html)
 
-## Ecriture caractère par caractère dans un fichier texte
+## Ecriture dans un fichier texte
 
 Pour  réaliser ce type d'écriture, nous utilisons la classe FileWriter. la documentation se trouve [ici](https://docs.oracle.com/javase/tutorial/essential/io/charstreams.html)
 
