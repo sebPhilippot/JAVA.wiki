@@ -45,13 +45,13 @@ La code complet devient
 ```
 FileWriter fw
 try{
-fw=new FileWriter("fichier.txt");
-fw.write('a');
+  fw=new FileWriter("fichier.txt");
+  fw.write('a');
 }
 catch(IOExceptions ioex){
   ioex.printStacktrace();
 }finally {
-    fw.close();
+   fw.close();
 }
 ```
 
@@ -62,37 +62,16 @@ La première étapes est de créer une instance de cette classe :
 
   `FileReader fr=new FileReader("fichier.txt");`
 
-Cette classe a un constructeur déclaré comme ceci : 
-
-`public FileWriter(String string) throws IOException`
-Ce qui oblige d'ajouter un block try/catch dans l'instanciation de cette classe. En effet, lorsque nous faisons `new FileWriter("fichier.txt");``nous faisons appel au constructeur ci-dessous.
-
-le code devient donc 
+Les étapes suivantes sont identiques à la classe FileWriter 
 
 ```
 try{
-FileWriter fw=new FileWriter("fichier.txt");
+   FileWriter fw=new FileWriter("fichier.txt");
 }
 catch(IOExceptions ioex){
   ioex.printStacktrace();
 }
 ```
-La seconde étape consiste à insérer des caractères dans  cet objet : 
-
-`fw.write('a');`
-
-le code devient donc : 
-```
-try{
-FileWriter fw=new FileWriter("fichier.txt");
-fw.write('a');
-}
-catch(IOExceptions ioex){
-  ioex.printStacktrace();
-}
-```
-
-La troisième étape consiste à libérer la ressource. La documentation ([ici](https://docs.oracle.com/javase/tutorial/essential/io/bytestreams.html) insiste bien sur l'importance de libérer les ressources. Elle préconise de le faire dans un bloc Finally.
 
 La code complet devient 
 
