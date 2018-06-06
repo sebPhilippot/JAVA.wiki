@@ -56,24 +56,15 @@ catch(IOExceptions ioex){
 ```
 
 # Lecture dans un fichier texte caractère par caractère
-Pour  réaliser ce type d'écriture, nous utilisons la classe FileReader. la documentation se trouve [ici](https://docs.oracle.com/javase/tutorial/essential/io/charstreams.html)
+Pour  réaliser ce type de lecture, nous utilisons la classe FileReader. la documentation se trouve [ici](https://docs.oracle.com/javase/tutorial/essential/io/charstreams.html)
 
-La première étapes est de créer une instance de cette classe : 
+La première étape est de créer une instance de cette classe : 
 
   `FileReader fr=new FileReader("fichier.txt");`
 
-Les étapes suivantes sont identiques à la classe FileWriter 
+Les étapes suivantes sont identiques à la classe FileWriter.
+Le code final est le suivant : 
 
-```
-try{
-   FileWriter fw=new FileWriter("fichier.txt");
-}
-catch(IOExceptions ioex){
-  ioex.printStacktrace();
-}
-```
-
-La code complet devient 
 
 ```
  FileReader fr=new FileReader("fichier.txt");
