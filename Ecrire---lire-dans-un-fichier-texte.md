@@ -39,7 +39,7 @@ catch(IOExceptions ioex){
 ```
 
 La troisième étape consiste à libérer la ressource.
-La documentation ([ici](https://docs.oracle.com/javase/tutorial/essential/io/bytestreams.html)) insiste bien sur l'importance de libérer les ressources. Elle préconise de le faire dans un bloc Finally à l'aide de la méthode close(). La classe FileWriter hérite de OutputStreamWriter  qui hérite à son tour de Writer. On peut voir qu'elle contient peu de méthodes, principalement des méthodes append(...), write(...) et une autre méthodeclose().
+La documentation ([ici](https://docs.oracle.com/javase/tutorial/essential/io/bytestreams.html)) insiste bien sur l'importance de libérer les ressources. Elle préconise de le faire dans un bloc Finally à l'aide de la méthode close(). La classe FileWriter hérite de OutputStreamWriter  qui hérite à son tour de Writer. On peut voir qu'elle contient peu de méthodes, principalement des méthodes append(...), write(...) et une autre méthode close().
 Les deux premières concernent le contenu du fichier elles sont très similaires, d'ailleurs la documentation de la méthode append(char c) dit : 
 > An invocation of this method of the form out.append(c) behaves in exactly the same way as the invocation out.write(c) 
 
