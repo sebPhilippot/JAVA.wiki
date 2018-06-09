@@ -1,6 +1,6 @@
 Il est souvent plus fréquent de lire un fichier properties.
 
-Il s'agit d'un fichier de propriétés. Chaque propriété est Un fichier Properties est de la forme
+Il s'agit d'un fichier de propriétés. Chaque propriété est un fichier Properties est de la forme
 
 clé=valeur ou clé:valeur
 
