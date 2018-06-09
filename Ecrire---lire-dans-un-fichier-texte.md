@@ -11,7 +11,7 @@ La première étape est de créer une instance de cette classe :
 Cette classe a un constructeur déclaré comme ceci : 
 
 `public FileWriter(String string) throws IOException`
-Ce qui oblige d'ajouter un block try/catch dans l'instanciation de cette classe. En effet, lorsque nous faisons `new FileWriter("fichier.txt");` nous faisons appel au constructeur ci-dessous.
+Ce qui oblige d'ajouter un block try/catch dans l'instanciation de cette classe. En effet, lorsque nous faisons `new FileWriter("fichier.txt");` nous faisons appel au constructeur ci-dessus.
 
 le code devient donc 
 
