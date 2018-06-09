@@ -84,6 +84,7 @@ BufferedWriter bw=null;
         finally{
             try {
                 bw.close();
+                fw.close()
             } catch (IOException ex) {
                 Logger.getLogger(Main.class.getName()).log(Level.SEVERE, null, ex);
             }
