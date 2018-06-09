@@ -18,3 +18,19 @@ properties.load(new FileInputStream("fichier.properties"));
 ```
 
 La signature de la méthode load() est la suivante `public void load(InputStream inStream) throws IOException` ce qui signifie qu'il soit propager l'exception IOException, soit placer l'appel à cet méthode dans un bloc try/catch.
+De même, la signature du constructeur de la classe FileInputStream est  `public FileInputStream(String name) throws FileNotFoundException`, donc il faudra également propager ou entouré de bloc try/catch l'exception FileNotFoundException
+
+Le code devient : 
+
+```
+  Properties properties;
+        try {
+            properties= new Properties();
+            properties.load(new FileInputStream("fichier.properties"));
+        } catch (FileNotFoundException ex) {
+            Logger.getLogger(Main.class.getName()).log(Level.SEVERE, null, ex);
+        } catch (IOException ex) {
+            Logger.getLogger(Main.class.getName()).log(Level.SEVERE, null, ex);
+        }
+```
+
