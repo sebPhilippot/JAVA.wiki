@@ -42,7 +42,7 @@ Le code devient :
         try {
             properties= new Properties();
             properties.load(new FileInputStream("fichier.properties"));
-           * String prenom=properties.getProperty("prenom");*
+           String prenom=properties.getProperty("prenom");
         } catch (FileNotFoundException ex) {
             Logger.getLogger(Main.class.getName()).log(Level.SEVERE, null, ex);
         } catch (IOException ex) {
