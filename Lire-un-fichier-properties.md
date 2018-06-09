@@ -2,7 +2,7 @@ Il est souvent plus fréquent de lire un fichier properties.
 
 Il s'agit d'un fichier de propriétés. Chaque propriété est Un fichier Properties est de la forme
 
-clé=valeur
+clé=valeur ou clé:valeur
 
 > Exemple : 
 > 
