@@ -39,7 +39,8 @@ catch(IOExceptions ioex){
 ```
 
 La troisième étape consiste à libérer la ressource.
-La documentation ([ici](https://docs.oracle.com/javase/tutorial/essential/io/bytestreams.html)) insiste bien sur l'importance de libérer les ressources. Elle préconise de le faire dans un bloc Finally à l'aide de la méthode close(). La classe FileWriter hérite de OutputStreamWriter  qui hérite à son tour de Writer. On peut voir qu'elle contient peu de méthodes, principalement des méthodes append(...), write(...) et une autre méthodeclose(). Les deux premières concernent le contenu du fichier elles sont très similaires, d'ailleurs la documentation de la méthode append(char c) dit : 
+La documentation ([ici](https://docs.oracle.com/javase/tutorial/essential/io/bytestreams.html)) insiste bien sur l'importance de libérer les ressources. Elle préconise de le faire dans un bloc Finally à l'aide de la méthode close(). La classe FileWriter hérite de OutputStreamWriter  qui hérite à son tour de Writer. On peut voir qu'elle contient peu de méthodes, principalement des méthodes append(...), write(...) et une autre méthodeclose().
+Les deux premières concernent le contenu du fichier elles sont très similaires, d'ailleurs la documentation de la méthode append(char c) dit : 
 > An invocation of this method of the form out.append(c) behaves in exactly the same way as the invocation out.write(c) 
 
 La dernière méthode concerne le flux lui même. 
@@ -65,6 +66,30 @@ Cette classe écrit directement dans le fichier, **ce qui n'est pas très perfor
 
 Pour pallier ce problème Java propose la classe BufferedWriter qui propose d'utiliser une zone mémoire (buffer) d'une certaine taille afin d'y stocker les caractères en cours d'écriture.Lorsque ce buffer est plein, JAVA fait appel à une méthode flush() de la classe Writer. Cette dernière permet de vider cette zone et demande au système d'exploitation d'écrire ces données dans le fichier, mais l'appel à cette méthode ne garantit pas que les données sont correctement écrites physiquement dans le fichier.
 Il est possible d'appeler cette méthode dans le programme lorsque l'on souhaite écrire nos données à un moment du programme spécifique.
+La méthode close() fait appel à la méthode flush()
+
+Le code suivant permet d'écrire un fichier texte par l'intermédiaire d'un buffer.
+
+```
+BufferedWriter bw=null;
+        try {
+          FileWriter fw=new FileWriter("test.txt");
+            bw=new BufferedWriter(fw);
+            bw.write("Bonjour");
+            bw.newLine();
+            bw.write("Salut");
+        } catch (IOException ex) {
+            Logger.getLogger(Main.class.getName()).log(Level.SEVERE, null, ex);
+        }
+        finally{
+            try {
+                bw.close();
+            } catch (IOException ex) {
+                Logger.getLogger(Main.class.getName()).log(Level.SEVERE, null, ex);
+            }
+        }
+```
+
 # Lecture dans un fichier texte caractère par caractère
 Pour  réaliser ce type de lecture, nous utilisons la classe FileReader. la documentation se trouve [ici](https://docs.oracle.com/javase/tutorial/essential/io/charstreams.html)
 
