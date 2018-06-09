@@ -4,7 +4,7 @@ La documentation générale pour les entrées/Sorties est [ici](https://docs.ora
 
 Pour  réaliser ce type d'écriture, nous utilisons la classe FileWriter. la documentation se trouve [ici](https://docs.oracle.com/javase/tutorial/essential/io/charstreams.html)
 
-La première étapes est de créer une instance de cette classe : 
+La première étape est de créer une instance de cette classe : 
 
   `FileWriter fw=new FileWriter("fichier.txt");`
 
