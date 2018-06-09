@@ -62,7 +62,7 @@ catch(IOExceptions ioex){
    fw.close();
 }
 ```
-Cette classe écrit directement dans le fichier, **ce qui n'est pas très performants**.
+Cette classe écrit directement dans le fichier, **ce qui n'est pas très performant**.
 
 Pour pallier ce problème Java propose la classe BufferedWriter qui propose d'utiliser une zone mémoire (buffer) d'une certaine taille afin d'y stocker les caractères en cours d'écriture.Lorsque ce buffer est plein, JAVA fait appel à une méthode flush() de la classe Writer. Cette dernière permet de vider cette zone et demande au système d'exploitation d'écrire ces données dans le fichier, mais l'appel à cette méthode ne garantit pas que les données sont correctement écrites physiquement dans le fichier.
 Il est possible d'appeler cette méthode dans le programme lorsque l'on souhaite écrire nos données à un moment du programme spécifique.
