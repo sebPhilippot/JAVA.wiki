@@ -14,8 +14,8 @@ Ici on attache un fichier à un l'objet _fis_
 
 Ici, on attache l'objet _dis_ au fichier par l'intermédiaire de _fis_. On bénéficie alors des méthodes de lectures plus évoluées de DataInputStream pour parcourir le fichier binaire.
 
-> Si on souhaite écrire dans un fichier à l'aide d'un buffer il faut passer par une classe BufferedOutputStream. Cette classe prend un FileInputStream en paramètre.C'est ce buffer qui sera passé en paramètre du DataInputStream
-`new DataOutputStream(new BufferedOutputStream(new FileOutputStream(dataFile)));`
+> Si on souhaite écrire dans un fichier à l'aide d'un buffer il faut passer par une classe BufferedInputStream. Cette classe prend un FileInputStream en paramètre.C'est ce buffer qui sera passé en paramètre du DataInputStream
+`new DataInputStream(new BufferedInputStream(new FileInputStream(dataFile)));`
 
 ## Ecrire dans un fichier
 
