@@ -33,20 +33,103 @@ while(!isEOF){
 Dans le code ci-dessus on déclare une variable a false, tant que cette variable est fausse on essaye de lire le fichier, lorsque on sera à la fin du fichier il y aura le déclenchement de l'exception et la variable deviendra vraie, la boucle s'arrêtera et on aura finit de lire le fichier.
 La lecture se fait avec les méthodes suivantes : 
 
-| Valeur de retour  | Méthodes      | Descriptions |
-| -------------     | ------------- |-------------|
-| boolean            | readBoolean​()       |Permet de renvoyer le prochain mot séparé par un espace |
-| byte     | readByte​()| Permet de renvoyer la prochaine valeur de type double séparé par un espace|
-| char	     | readChar​() | Permet de renvoyer la prochaine valeur de type int séparé par un espace|
-| double     | readDouble​()| Permet de renvoyer la prochaine valeur de type booléen séparé par un espace|
-| float     | readFloat​() | Permet de renvoyer la prochaine valeur de type float séparé par un espace|
-| void     | nextLine() | Permet de renvoyer la prochaine ligne|
-| void     | readFully​(byte[] b) | Permet de renvoyer la prochaine ligne|
-| int     | readInt​()| Permet de renvoyer la prochaine ligne|
-| Long     | readLong​()| Permet de renvoyer la prochaine ligne|
-| short     | readShort​()| Permet de renvoyer la prochaine ligne|
-| String     | readUTF​()| Permet de renvoyer la prochaine ligne|
- 
+### Method Summary
+
+Methods
+
+Modifier and Type
+
+Method and Description
+
+`boolean`
+
+`**[readBoolean](../../java/io/DataInput.html#readBoolean())**()`
+
+Reads one input byte and returns `true` if that byte is nonzero, `false` if that byte is zero.
+
+`byte`
+
+`**[readByte](../../java/io/DataInput.html#readByte())**()`
+
+Reads and returns one input byte.
+
+`char`
+
+`**[readChar](../../java/io/DataInput.html#readChar())**()`
+
+Reads two input bytes and returns a `char` value.
+
+`double`
+
+`**[readDouble](../../java/io/DataInput.html#readDouble())**()`
+
+Reads eight input bytes and returns a `double` value.
+
+`float`
+
+`**[readFloat](../../java/io/DataInput.html#readFloat())**()`
+
+Reads four input bytes and returns a `float` value.
+
+`void`
+
+`**[readFully](../../java/io/DataInput.html#readFully(byte[]))**(byte[] b)`
+
+Reads some bytes from an input stream and stores them into the buffer array `b`.
+
+`void`
+
+`**[readFully](../../java/io/DataInput.html#readFully(byte[],%20int,%20int))**(byte[] b, int off, int len)`
+
+Reads `len` bytes from an input stream.
+
+`int`
+
+`**[readInt](../../java/io/DataInput.html#readInt())**()`
+
+Reads four input bytes and returns an `int` value.
+
+`[String](../../java/lang/String.html "class in java.lang")`
+
+`**[readLine](../../java/io/DataInput.html#readLine())**()`
+
+Reads the next line of text from the input stream.
+
+`long`
+
+`**[readLong](../../java/io/DataInput.html#readLong())**()`
+
+Reads eight input bytes and returns a `long` value.
+
+`short`
+
+`**[readShort](../../java/io/DataInput.html#readShort())**()`
+
+Reads two input bytes and returns a `short` value.
+
+`int`
+
+`**[readUnsignedByte](../../java/io/DataInput.html#readUnsignedByte())**()`
+
+Reads one input byte, zero-extends it to type `int`, and returns the result, which is therefore in the range `0` through `255`.
+
+`int`
+
+`**[readUnsignedShort](../../java/io/DataInput.html#readUnsignedShort())**()`
+
+Reads two input bytes and returns an `int` value in the range `0` through `65535`.
+
+`[String](../../java/lang/String.html "class in java.lang")`
+
+`**[readUTF](../../java/io/DataInput.html#readUTF())**()`
+
+Reads in a string that has been encoded using a [modified UTF-8](#modified-utf-8) format.
+
+`int`
+
+`**[skipBytes](../../java/io/DataInput.html#skipBytes(int))**(int n)`
+
+Makes an attempt to skip over `n` bytes of data from the input stream, discarding the skipped bytes.
 ## Ecrire dans un fichier
 
 Pour  réaliser ce type d'écriture, nous utilisons la classe FileWriter. la documentation se trouve [ici](https://docs.oracle.com/javase/10/docs/api/java/io/FileOutputStream.html)
