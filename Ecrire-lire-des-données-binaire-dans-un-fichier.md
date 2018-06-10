@@ -33,20 +33,20 @@ while(!isEOF){
 Dans le code ci-dessus on déclare une variable a false, tant que cette variable est fausse on essaye de lire le fichier, lorsque on sera à la fin du fichier il y aura le déclenchement de l'exception et la variable deviendra vraie, la boucle s'arrêtera et on aura finit de lire le fichier.
 La lecture se fait avec les méthodes suivantes : 
 
-|boolean| readBoolean()| Reads one input byte and returns true if that byte is nonzero, false if that byte is zero.
-|byte| 	readByte()| Reads one input byte and returns true if that byte is nonzero, false if that byte is zero.
-|char| readChar()| Reads one input byte and returns true if that byte is nonzero, false if that byte is zero.
-|double| readDouble()| Reads one input byte and returns true if that byte is nonzero, false if that byte is zero.
-|float| readFloat()| Reads one input byte and returns true if that byte is nonzero, false if that byte is zero.
-|void| 	readFully()| Reads one input byte and returns true if that byte is nonzero, false if that byte is zero.
-|void| readFully()| Reads one input byte and returns true if that byte is nonzero, false if that byte is zero.
-|int| readInt()| Reads one input byte and returns true if that byte is nonzero, false if that byte is zero.
-|long| readLong()| Reads one input byte and returns true if that byte is nonzero, false if that byte is zero.
-|short| readShort()| Reads one input byte and returns true if that byte is nonzero, false if that byte is zero.
-|int| 	readUnsignedByte()| Reads one input byte and returns true if that byte is nonzero, false if that byte is zero.
-|int| readUnsignedShort()| Reads one input byte and returns true if that byte is nonzero, false if that byte is zero.
-|String| readUTF()| Reads one input byte and returns true if that byte is nonzero, false if that byte is zero.
-|int| 	skipBytes(int n)| Reads one input byte and returns true if that byte is nonzero, false if that byte is zero.
+| boolean | readBoolean() | Reads one input byte and returns true if that byte is nonzero, false if that byte is zero.
+| byte | 	readByte() | Reads one input byte and returns true if that byte is nonzero, false if that byte is zero.
+| char | readChar()| Reads one input byte and returns true if that byte is nonzero, false if that byte is zero.
+| double | readDouble()| Reads one input byte and returns true if that byte is nonzero, false if that byte is zero.
+| float | readFloat()| Reads one input byte and returns true if that byte is nonzero, false if that byte is zero.
+| void | readFully()| Reads one input byte and returns true if that byte is nonzero, false if that byte is zero.
+| void | readFully() | Reads one input byte and returns true if that byte is nonzero, false if that byte is zero.
+| int | readInt() | Reads one input byte and returns true if that byte is nonzero, false if that byte is zero.
+| long | readLong() | Reads one input byte and returns true if that byte is nonzero, false if that byte is zero.
+| short | readShort() | Reads one input byte and returns true if that byte is nonzero, false if that byte is zero.
+| int | 	readUnsignedByte() | Reads one input byte and returns true if that byte is nonzero, false if that byte is zero.
+| int | readUnsignedShort() | Reads one input byte and returns true if that byte is nonzero, false if that byte is zero.
+| String | readUTF() | Reads one input byte and returns true if that byte is nonzero, false if that byte is zero.
+| int | skipBytes(int n) | Reads one input byte and returns true if that byte is nonzero, false if that byte is zero.
 
 
 
