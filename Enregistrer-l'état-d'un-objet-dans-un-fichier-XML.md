@@ -1,4 +1,5 @@
 La documentation pour ce genre d'opération est [ici](https://docs.oracle.com/javase/tutorial/jaxb/intro/)
+
 Enregistrer l'état d'un objet s'appelle la  **sérialisation**, c'est possible de le faire en plusieurs format dont l'XML. C'est ce dernier qui est traité ici à l'aide d'un outil fournit par le JDK nommé JAXB.
 
 Cette librairie permet de générer des classes depuis un fichier XML, enregistrer l'état d'un objet dans un fichier XML ou bien récupérer l'état depuis un fichier XML
@@ -33,4 +34,9 @@ Le code permettant de créer un objet Marshaller est le suivant :
 ` Marshaller m=jaxb.createMarshaller();`
 
 Ensuite, il suffit d'appeler la méthode marshall() de la classe Marshaller.
+
+La documentation dit : 
+> The first parameter of the overloaded Marshaller.marshal(java.lang.Object, ...) methods must be a JAXB element as computed by JAXBIntrospector.isElement(java.lang.Object); otherwise, a Marshaller.marshal method must throw a MarshalException. There exist two mechanisms to enable marshalling an instance that is not a JAXB element. One method is to wrap the instance as a value of a JAXBElement, and pass the wrapper element as the first parameter to a Marshaller.marshal method. For java to schema binding, it is also possible to simply annotate the instance's class with @XmlRootElement.
+
+
 
