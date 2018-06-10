@@ -2,36 +2,35 @@ Pour écrire ou lire des des données binaires dans une fichier, nous utilisons 
 
 ## Ecrire dans un fichier
 
-Pour  réaliser ce type d'écriture, nous utilisons la classe FileWriter. la documentation se trouve [ici](https://docs.oracle.com/javase/tutorial/essential/io/charstreams.html)
+Pour  réaliser ce type d'écriture, nous utilisons la classe FileWriter. la documentation se trouve [ici](https://docs.oracle.com/javase/10/docs/api/java/io/FileOutputStream.html)
 
 La première étape est de créer une instance de cette classe : 
 
-  `FileWriter fw=new FileWriter("fichier.txt");`
+  `FileOutputStream fw=new FileOutputStream("fichier.txt");`
 
 Cette classe a un constructeur déclaré comme ceci : 
 
-`public FileWriter(String string) throws IOException`
-Ce qui oblige d'ajouter un block try/catch dans l'instanciation de cette classe. En effet, lorsque nous faisons `new FileWriter("fichier.txt");` nous faisons appel au constructeur ci-dessus.
+`public FileOutputStream​(String name) throws FileNotFoundException`
+Ce qui oblige d'ajouter un block try/catch dans l'instanciation de cette classe. En effet, lorsque nous faisons `new FileOutputStream("copy.png");` nous faisons appel au constructeur ci-dessus.
 
 le code devient donc 
 
 ```
 try{
-FileWriter fw=new FileWriter("fichier.txt");
+FileOutputStream fos=new FileOutputStream("copy.png");
 }
 catch(IOExceptions ioex){
   ioex.printStacktrace();
 }
 ```
-La seconde étape consiste à insérer des caractères dans  cet objet : 
+La seconde étape consiste à insérer un tableau d'octet dans  cet objet. Ceci est rendu possible par l'appel à la méthode _write_ 
 
-`fw.write('a');`
+`fos.write(tableauOctet);`
 
 le code devient donc : 
 ```
 try{
-FileWriter fw=new FileWriter("fichier.txt");
-fw.write('a');
+FileOutputStream fos=new FileOutputStream("copy.png");
 }
 catch(IOExceptions ioex){
   ioex.printStacktrace();
