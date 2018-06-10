@@ -12,7 +12,7 @@ Ici on attache un fichier à un l'objet _fis_
 
 `DataInputStream dis=new DataInputStream(fis);`
 
-Ici, on attache l'objet _dis_ au fichier par l'intermédiaire de _fis_. On bénéficie alors des méthode de lectures plus évoluées de DataInputStream pour parcourir le fichier binaire.
+Ici, on attache l'objet _dis_ au fichier par l'intermédiaire de _fis_. On bénéficie alors des méthodes de lectures plus évoluées de DataInputStream pour parcourir le fichier binaire.
 
 ## Ecrire dans un fichier
 
