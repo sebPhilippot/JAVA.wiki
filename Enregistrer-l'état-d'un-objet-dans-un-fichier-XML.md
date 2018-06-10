@@ -35,8 +35,8 @@ Le code permettant de créer un objet Marshaller est le suivant :
 
 Ensuite, il suffit d'appeler la méthode marshall() de la classe Marshaller.
 
-La documentation dit : 
+La documentation [[ici]](https://docs.oracle.com/javaee/5/api/javax/xml/bind/Marshaller.html) dit : 
 > The first parameter of the overloaded Marshaller.marshal(java.lang.Object, ...) methods must be a JAXB element as computed by JAXBIntrospector.isElement(java.lang.Object); otherwise, a Marshaller.marshal method must throw a MarshalException. There exist two mechanisms to enable marshalling an instance that is not a JAXB element. One method is to wrap the instance as a value of a JAXBElement, and pass the wrapper element as the first parameter to a Marshaller.marshal method. For java to schema binding, it is also possible to simply annotate the instance's class with @XmlRootElement.
 
-
-
+Ce qui signifie que lorsque l'on va faire `m.marshal(notreObjet,...)` notreObjet doit être un élément JAXB. Pour rendre un objet élément de JAXB nous avons deux solutions : 
+* Annoté la classe de notreObjet par @XmlRootElement
