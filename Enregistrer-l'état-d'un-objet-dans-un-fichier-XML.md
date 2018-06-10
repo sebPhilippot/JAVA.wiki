@@ -12,11 +12,22 @@ Voici le code pour créer un contexte JAXB
 
 `JAXBContext jaxb = JAXBContext.newInstance("fr.formation.cookbook");`
 
+La méthode newInstance propage l'exception JAXBException. le code devient donc : 
+
+```
+  try {
+      JAXBContext jaxb = JAXBContext.newInstance("fr.formation.cookbook");
+  } catch (JAXBException ex) {
+      Logger.getLogger(Main.class.getName()).log(Level.SEVERE, null, ex);
+  }
+```
+
 ## Sérialisation d'un objet dans un fichier XML
 
 JAVA nous donne une classe Marchaller, qui fournit la capacité de transformer un objet JAVA en fichier XML.
 Un objet de type Marshaller est créé depuis le contexte JaxB.
 
+Le code permettant de créer un objet Marshaller est le suivant : 
 
-
+` Marshaller m=jaxb.createMarshaller();`
 
