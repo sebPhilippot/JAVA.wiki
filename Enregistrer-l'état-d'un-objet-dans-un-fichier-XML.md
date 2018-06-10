@@ -1,2 +1,22 @@
 Enregistrer l'état d'un objet s'appelle la  **sérialisation**, c'est possible de le faire en plusieurs format dont l'XML. C'est ce dernier qui est traité ici à l'aide d'un outil fournit par le JDK nommé JAXB.
 
+Cette librairie permet de générer des classes depuis un fichier XML, enregistrer l'état d'un objet dans un fichier XML ou bien récupérer l'état depuis un fichier XML
+
+La première étape consiste à créer un contexte d'exécution de JAXB.Ce contexte permet d'avoir un package dans lequel les classes seront générées et les objets manipulés (sauvegarde et récupération de leurs états).
+
+voici le code permettant de créer un contexte JAXB.
+
+JAXBContext.newInstance( "com.acme.foo:com.acme.bar" ) la documentation pour cette méthode est [ici](https://docs.oracle.com/javaee/5/api/javax/xml/bind/JAXBContext.html#newInstance), Cette méthode renvoie un objet de type JAXBContext.
+
+Voici le code pour créer un contexte JAXB
+
+`JAXBContext jaxb = JAXBContext.newInstance("fr.formation.cookbook");`
+
+## Sérialisation d'un objet dans un fichier XML
+
+JAVA nous donne une classe Marchaller, qui fournit la capacité de transformer un objet JAVA en fichier XML.
+Un objet de type Marshaller est créé depuis le contexte JaxB.
+
+
+
+
