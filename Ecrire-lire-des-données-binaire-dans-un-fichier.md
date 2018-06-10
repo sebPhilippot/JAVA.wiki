@@ -1,8 +1,17 @@
-La classe InputStream sert de base à toutes les classes qui souhaitent lire des flux binaires.
+La classe InputStream sert de base à toutes les classes qui souhaitent lire des flux binaires. La classe 
 
 Pour écrire ou lire des des données binaires dans une fichier, nous utilisons respectivement les classes FileOutPutStream ( [doc](https://docs.oracle.com/javase/7/docs/api/java/io/FileOutputStream.html)) et FileInputStream ([doc](https://docs.oracle.com/javase/7/docs/api/java/io/FileInputStream.html)).
 
 ## Lire dans un fichier
+FileInputStream hérite de InputStream et est dédiée à la lecture des fichiers de données binaires. Toutefois, cette classe est assez rudimentaire et contient des méthodes de lectures basiques.
+Il existe une autre classe avec des méthodes de lectures plus évoluées qui n'est pas spécifique aux fichiers mais pour tout type de flux binaire. Cette classe à un constructeur qui prend un objet de type FileInputStream en paramètre.
+
+`FileInputStream fis=new FileInputStream("fichier.dat");`
+Ici on attache un fichier à un l'objet _fis_
+
+`DataInputStream dis=new DataInputStream(fis);`
+
+Ici, on attache l'objet _dis_ au fichier par l'intermédiaire de _fis_. On bénéficie alors des méthode de lectures plus évoluées de DataInputStream pour parcourir le fichier binaire.
 
 ## Ecrire dans un fichier
 
