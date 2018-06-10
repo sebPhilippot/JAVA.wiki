@@ -31,7 +31,21 @@ while(!isEOF){
 ```
 
 Dans le code ci-dessus on déclare une variable a false, tant que cette variable est fausse on essaye de lire le fichier, lorsque on sera à la fin du fichier il y aura le déclenchement de l'exception et la variable deviendra vraie, la boucle s'arrêtera et on aura finit de lire le fichier.
+La lecture se fait avec les méthodes suivantes : 
 
+| Valeur de retour  | Méthodes      | Descriptions |
+| -------------     | ------------- |-------------|
+| boolean            | readBoolean​()       |Permet de renvoyer le prochain mot séparé par un espace |
+| byte     | readByte​()| Permet de renvoyer la prochaine valeur de type double séparé par un espace|
+| char	     | readChar​() | Permet de renvoyer la prochaine valeur de type int séparé par un espace|
+| double     | readDouble​()| Permet de renvoyer la prochaine valeur de type booléen séparé par un espace|
+| float     | readFloat​() | Permet de renvoyer la prochaine valeur de type float séparé par un espace|
+| void     | nextLine() | Permet de renvoyer la prochaine ligne|
+| void     | readFully​(byte[] b) | Permet de renvoyer la prochaine ligne|
+| int     | readInt​()| Permet de renvoyer la prochaine ligne|
+| Long     | readLong​()| Permet de renvoyer la prochaine ligne|
+| short     | readShort​()| Permet de renvoyer la prochaine ligne|
+| String     | readUTF​()| Permet de renvoyer la prochaine ligne|
  
 ## Ecrire dans un fichier
 
