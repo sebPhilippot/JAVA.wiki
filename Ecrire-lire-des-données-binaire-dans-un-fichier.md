@@ -19,13 +19,15 @@ Ici, on attache l'objet _dis_ au fichier par l'intermédiaire de _fis_. On bén�
 
 L'objet _dis_ a maintenant la capacité de parcourir le fichier jusqu'à la fin. Cette fin est déterminée par la levée d'une exception EOFException. 
 
+```
 boolean isEOF=false;
 while(!isEOF){
   try{
-
-  
-
-}
+      //Lecture du fichier   
+  }catch(EOFExcetpion eofex){
+      isEOF=true;
+   }
+```
 ## Ecrire dans un fichier
 
 Pour  réaliser ce type d'écriture, nous utilisons la classe FileWriter. la documentation se trouve [ici](https://docs.oracle.com/javase/10/docs/api/java/io/FileOutputStream.html)
