@@ -41,3 +41,29 @@ La documentation [[ici]](https://docs.oracle.com/javaee/5/api/javax/xml/bind/Mar
 Ce qui signifie que lorsque l'on va faire `m.marshal(notreObjet,...)` notreObjet doit être un élément JAXB. Pour rendre un objet élément de JAXB nous avons deux solutions : 
 * Annoter la classe de _notreObjet_ par @XmlRootElement
 * Englober _notreObjet_ dans un JAXBElement
+
+Nous avons seulement vu le premier point, une classe annotée.
+
+Le second paramètre est la sortie fichier XML ou console. Dans le cas d'un fichier XML le code est le suivant : 
+
+`m.marshal(notreObjet,new FileOutputStream("example.xml"));`
+
+L'appel du constructeur new FileOutputStream("example.xml") nous oblige à se préoccuper de l'exception FileNotFoundException en ajoutant la clause catch par exemple.
+
+Le code complet est : 
+
+```
+    try{
+             JAXBContext jaxb = JAXBContext.newInstance("fr.formation.cookbook.model");
+             FOO f = new FOO();
+             f.setFoo("TEST");
+             FileOutputStream out=new FileOutputStream("foo.xml");
+             Marshaller m=jaxb.createMarshaller();
+             m.marshal(f, out);
+        } catch (JAXBException ex) {
+            Logger.getLogger(Main.class.getName()).log(Level.SEVERE, null, ex);
+        } catch (FileNotFoundException ex) {
+            Logger.getLogger(Main.class.getName()).log(Level.SEVERE, null, ex);
+        }
+```
+
