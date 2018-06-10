@@ -49,6 +49,21 @@ La lecture se fait avec les méthodes suivantes :
 | String | readUTF() | Reads in a string that has been encoded using a modified UTF-8 format.|
 | int | skipBytes(int n) |Makes an attempt to skip over n bytes of data from the input stream, discarding the skipped bytes. |
  
+```
+boolean isEOF=false;
+int unit;
+String desc;
+while(!isEOF){
+  try{
+         unit = dis.readInt();
+        desc = dis.readUTF(); 
+        System.out.println("unit : "+unit+" desc : "+desc);
+ }catch(EOFExcetpion eofex){
+      isEOF=true;
+   }
+}
+```
+
 ## Ecrire dans un fichier
 
 Pour  réaliser ce type d'écriture, nous utilisons la classe FileWriter. la documentation se trouve [ici](https://docs.oracle.com/javase/10/docs/api/java/io/FileOutputStream.html)
