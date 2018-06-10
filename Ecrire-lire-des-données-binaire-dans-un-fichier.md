@@ -25,14 +25,29 @@ catch(IOExceptions ioex){
 ```
 La seconde étape consiste à insérer un tableau d'octet dans  cet objet. Ceci est rendu possible par l'appel à la méthode _write_ 
 
-`fos.write(tableauOctet);`
+Exemple :  récupération des données binaires d'une image
+```
+  File f =new File("java.png");
+  byte[] arrayByte = Files.readAllBytes(f.toPath());
+```
+Avec la méthode write sur l'objet arrayByte on fait une copie de l'image _java.png_
+`fos.write(arrayByte);`
 
 le code devient donc : 
 ```
+FileOutputStream fos=null;
 try{
-FileOutputStream fos=new FileOutputStream("copy.png");
+ File f =new File("java.png");
+  byte[] array = Files.readAllBytes(f.toPath());
+  fos=new FileOutputStream("copy.png");
+  fos.write(arrayByte);
 }
 catch(IOExceptions ioex){
   ioex.printStacktrace();
-}
+}finally{
+  try {
+    fos.close();
+   } catch (IOException ex) {
+        Logger.getLogger(Main.class.getName()).log(Level.SEVERE, null, ex);
+   }
 ```
