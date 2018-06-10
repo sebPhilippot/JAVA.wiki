@@ -7,6 +7,7 @@ FileInputStream hérite de InputStream et est dédiée à la lecture des fichier
 Il existe une autre classe avec des méthodes de lectures plus évoluées qui n'est pas spécifique aux fichiers mais pour tout type de flux binaire. Cette classe à un constructeur qui prend un objet de type FileInputStream en paramètre.
 
 `FileInputStream fis=new FileInputStream("fichier.dat");`
+
 Ici on attache un fichier à un l'objet _fis_
 
 `DataInputStream dis=new DataInputStream(fis);`
