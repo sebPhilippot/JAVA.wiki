@@ -66,4 +66,24 @@ Le code complet est :
             Logger.getLogger(Main.class.getName()).log(Level.SEVERE, null, ex);
         }
 ```
+Lire dans un fichier XML
 
+La récupération de l'état d'un objet s'appelle la **désérialisation**. Elle suit extament le même principe. Ce n'est plus un FIleOutputStream mais un FIleINputSTream et on n'utilise plus une objet de type Marshaller mais un objet de type Unmarchaller.
+
+Ce qui donne le code suivant : 
+
+```
+ try {
+            JAXBContext jaxb = JAXBContext.newInstance(FOO.class);
+            
+            FileInputStream out=new FileInputStream("foo.xml");
+            Unmarshaller m=jaxb.createUnmarshaller();
+             FOO f=(FOO) m.unmarshal(out);
+             
+             System.out.println("f = "+f.getFoo());
+        } catch (JAXBException ex) {
+            Logger.getLogger(Main.class.getName()).log(Level.SEVERE, null, ex);
+        } catch (FileNotFoundException ex) {
+            Logger.getLogger(Main.class.getName()).log(Level.SEVERE, null, ex);
+        }
+```
